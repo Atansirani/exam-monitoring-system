@@ -1,0 +1,9 @@
+opencv-python-headless==4.10.0.84
+mediapipe==0.10.21
+protobuf==4.25.8
+numpy==1.26.4
+ultralytics==8.3.5
+torch>=2.1.0
+torchvision>=0.16.0
+pillow==10.2.0
+streamlit>=1.38.0
