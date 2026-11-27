@@ -6,5 +6,4 @@ ultralytics==8.3.5
 torch>=2.1.0
 torchvision>=0.16.0
 pillow==10.2.0
-streamlit>=1.38.0
-streamlit-camera-input-live
+gradio>=4.44.0
