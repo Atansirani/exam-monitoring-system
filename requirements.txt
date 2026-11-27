@@ -1,4 +1,0 @@
-numpy
-mediapipe
-inference_sdk
-opencv-contrib-python==4.10.0.82

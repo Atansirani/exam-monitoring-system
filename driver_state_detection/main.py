@@ -69,7 +69,7 @@ def main():
     )
 
     # LOAD LOCAL YOLO MODEL
-    model = YOLO(r"C:\Users\ASHISH\Downloads\Driver-State-Detection\best.pt")
+    model = YOLO(r"E:\exam monitoring\Driver-State-Detection\best.pt")
 
     cap = cv2.VideoCapture(args.camera)
     if not cap.isOpened():
@@ -130,7 +130,7 @@ def main():
             if looking_away:
                 print("Looking away")
 
-            if asleep or looking_away or distracted:
+            if looking_away or distracted:
                 winsound.Beep(1000, 1000)
 
         # -----------------------------
